@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://macboost-labs-2027.netlify.app/davinci-resolve-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-=for-the-badge&logo=apple&logoColor=white" alt="Install DaVinci Resolve Studio 2027">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-2DD4BF?style=for-the-badge&logo=apple&logoColor=white" alt="Install DaVinci Resolve Studio 2027">
   </a>
 </p>
 
